@@ -13,7 +13,7 @@ To save space, the feather doubler goes **over the top** of the two feathers.  T
 
 The female headers that came with the Feather Doubler are soldered upside down as well (that is, the pins for the female header stick out the side of the feather double that has the silk screen labeling on it.  (add pictures here)
 
-If you're going to use the 3D case included in this repo, make sure the RP2040 is on the left as you look at its USB-C port.  The Airlift will then be on the right with the STEMMA connector facing the same direction as the USB-C port on the RP2040.
+If you're going to use the 3D case included in this repo ([also available for modification on TinkerCAD](https://www.tinkercad.com/things/ic4v2lxurGZ-rp2040-wifi-remote-receiver-case)), make sure the RP2040 is on the left as you look at its USB-C port.  The Airlift will then be on the right with the STEMMA connector facing the same direction as the USB-C port on the RP2040.
 
 # Compiling the Code
 You'll need the Arduino IDE plus some board definitions and libraries.
