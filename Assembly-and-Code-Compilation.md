@@ -29,7 +29,7 @@ Once you have all that, you need to create `arduino_secrets.h` that includes the
 #define SECRET_SSID "<your SSID>"
 #define SECRET_PASS "<your SSID password>"
 
-#define BROKER_ADDR IPAddress(127,0,0,1)
+#define BROKER_ADDR IPAddress(127,0,0,1) // should be the actual IP of your MQTT broker
 #define DEVICE_NAME "Name of Remote"
 #define LONG_PRESS_THRESHOLD 300
 ```
