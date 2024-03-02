@@ -6,7 +6,7 @@ The links here are **NOT** affiliate links.  They are provided for convenience s
 - [Adafruit Airlift Featherwing](https://www.adafruit.com/product/4264)
 - [Adafruit Feather Doubler](https://www.adafruit.com/product/2890) (not required, but the 3D case assumes you're using it)
 - USB power cable (at least one end needs to be USB-C) and power source
-- some kind of USB key based remote (like the one sold with the OSMC Vero 4K+)
+- some kind of USB key based remote ([like the one sold with the OSMC Vero 4K+](https://osmc.tv/store/product/osmc-remote-control/))
 
 # Assembly
 To save space, the feather doubler goes **over the top** of the two feathers.  The best way to manage that is to mount the male headers that came with your feathers so that the long part is facing the top of the feather (so you flip it over to solder it). (add pictures here)
