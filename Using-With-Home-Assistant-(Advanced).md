@@ -84,3 +84,22 @@ sequence:
 mode: single
 icon: mdi:remote
 ```
+# Toggling State
+Because I really only have two activities and am trying to use a 13 button remote, rather than dedicating buttons (or long presses) to switch to an activity, I have a long press on the menu button toggle between the AppleTV and the Vero V.  If you have a bunch of activities, you might need to find a remote with some spare buttons.
+```
+alias: UC Change Activity
+sequence:
+  - if:
+      - condition: state
+        entity_id: input_text.uc_activity
+        state: kodi
+    then:
+      - service: script.uc_change_activity_to_appletv
+        metadata: {}
+        data: {}
+    else:
+      - service: script.uc_change_activity_to_kodi
+        data: {}
+mode: single
+```
+I have the Bravia controls set behind a long press on the home button, but I almost never need it.  The "kodi" and "appletv" states use the Bravia volume controls, and the activity scripts use the Bravia input controls.  So I never have to use the "bravia" state much.  As an added bonus, the Sony ATMOS sound bar I have is controlled via HDMI-CEC, so it turns on when the TV turns on, turns off when the TV turns off, and accepts volume commands from the Bravia.  Which is good, as the soundbar only has IR control natively.
