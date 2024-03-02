@@ -2,9 +2,9 @@
 The links here are **NOT** affiliate links.  They are provided for convenience so that you don't have to go hunting for the specific hardware you need for this project.  I make nothing if you click on them.
 
 # Hardware List
-- Adafruit RP2040 USB Host
-- Adafruit Airlift Featherwing
-- Adafruit Feather Doubler (not required, but the 3D case assumes you're using it)
+- [Adafruit RP2040 USB Host](https://www.adafruit.com/product/5723)
+- [Adafruit Airlift Featherwing](https://www.adafruit.com/product/4264)
+- [Adafruit Feather Doubler] (https://www.adafruit.com/product/2890) (not required, but the 3D case assumes you're using it)
 - USB power cable (at least one end needs to be USB-C) and power source
 - some kind of USB key based remote (like the one sold with the OSMC Vero 4K+)
 
