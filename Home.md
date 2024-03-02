@@ -1,1 +1,3 @@
 Code that drives an Adafruit RP2040 USB Host with Airlift Feather that takes input from an HID keyboard (most likely one of those remotes with a little USB key reciever) and sends it on to Home Assistant so you can control actions based on remote clicks.
+
+There are two versions of this, one for an RP2040 USB Host Board, and one for an ESP32-S3 board.  The ESP32-S3 version only works for about 10 minutes before the USB Host stops responding.  I have no idea why, and the RP2040 has been rock solid, so I stopped trying to figure it out.  The code is included here in case anyone wants to take more of a look at it, but all the instructions on the wiki regarding compiling are for the RP2040.
