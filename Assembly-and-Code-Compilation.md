@@ -8,6 +8,8 @@ The links here are **NOT** affiliate links.  They are provided for convenience s
 - USB power cable (at least one end needs to be USB-C) and power source
 - some kind of USB key based remote ([like the one sold with the OSMC Vero 4K+](https://osmc.tv/store/product/osmc-remote-control/))
 
+One note about the power source.  You cannot, from my experience, run this long term off the USB port of another device.  You need a power supply that likely provides at least 5V 1A, and 5V 1.5A might be better.  You're trying to power a USB device from the USBA port on the RP2040 along with the processor and the Airlift.  I tried with a device that outputs 5V 0.9A on a USB3 port, and I would get brownouts on the RP2040 that caused remote presses to be sent again at random.  Once I switched to a dedicated power supply, the ghost press problem went away.
+
 # Assembly
 To save space, the feather doubler goes **over the top** of the two feathers.  The best way to manage that is to mount the male headers that came with your feathers so that the long part is facing the top of the feather (so you flip it over to solder it). Here's a couple pictures so you can see what I mean:
 
