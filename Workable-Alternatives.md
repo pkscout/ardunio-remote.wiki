@@ -44,7 +44,7 @@ keyboard_remote:
       - 'key_up'
       - 'key_down'
 ```
-and then created a trigger based binary sensor that would be off when a key is up and on when a key is down.  Where you put it depends a bit on how you've organized things.  Basically it has to go in the `templates` section.  For me I have this line in my config:
+and then create a trigger based binary sensor that would be off when a key is up and on when a key is down.  Where you put it depends a bit on how you've organized things.  Basically it has to go in the `templates` section.  For me I have this line in my config:
 ```
 template: !include_dir_merge_list template
 ```
