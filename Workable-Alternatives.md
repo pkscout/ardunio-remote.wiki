@@ -48,7 +48,7 @@ and then create a trigger based binary sensor that would be off when a key is up
 ```
 template: !include_dir_merge_list template
 ```
-So the trigger template below is in a file called `remote.yaml` in the template folder.  This binary sensor has some attributes with the key code pressed appended with either `-L` or `-S` depending on whether it was a long or short press.
+So the trigger template below is in a file called `remote.yaml` in the template folder.  This binary sensor has some attributes with the key code pressed appended with either `-L` or `-S` depending on whether it was a long or short press (inspired by [this post from The Helpful Idiot](https://thehelpfulidiot.com/fully-local-universal-remote-control-with-home-assistant).
 ```
 - trigger:
   - platform: event
