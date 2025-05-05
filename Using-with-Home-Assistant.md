@@ -156,7 +156,7 @@ Home Assistant is able to control a lot of different devices, and in my case all
 - AppleTV
 - Bravia TV (this is the sort of - I really only need to power it on, switch inputs, and control the volume. But sometimes I need to get to the settings for the TV too).
 
-#Using State
+# Using State
 The key to using this as a universal remote is to have a way of setting a state for the remote and then using that to tell HA what action to take.  To do that I created a text input helper and then some scripts to change the state as needed.  For example, here's the script that changes to the AppleTV.  It changes the state of the input helper, switches the HDMI input, and wakes up the AppleTV.
 ```
 alias: UC Change Activity to AppleTV
