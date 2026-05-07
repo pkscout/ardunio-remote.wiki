@@ -1,9 +1,14 @@
-If building and compiling code it's your thing, here are some alternatives:
+If building and compiling code isn't your thing, here are some alternatives:
 
 # Similar Thing with a Raspberry Pi
 I first wrote this as a Python script running on a Raspberry Pi.  It's a bit less work to get it running and should mostly do the same thing.
 
 https://github.com/pkscout/rpi-keyboard-to-mqtt
+
+# Using a Harmony Companion Remote
+OK, this is technically still compiling code, but this is what I'm using now.  You connect a radio reciever to an ESP32 board and then use your old Harmony Hub to pair the EPS32 setup to the Harmony Companion remote.
+
+https://github.com/pkscout/Harmoino
 
 # Doing This Only in Home Assistant
 If you can plug the USB device in to your Home Assistant setup, you can use the [Keyboard Remote](https://www.home-assistant.io/integrations/keyboard_remote/) integration.  This is really only useful if you have one remote and it will be close enough for the RF signal to get to your HA setup.  In my case I can still use the remote anywhere in our 1200 sqft apartment.  If you want multiple remotes it's going to get harder and more confusing to setup, but I suppose it's possible.
